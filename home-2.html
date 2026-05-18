@@ -57,7 +57,9 @@
             .split-hero { flex-direction: column; height: auto; padding-top: 0 !important; }
             .split-left { padding: 150px 20px 80px; text-align: center; }
             .split-right { height: 400px; }
-            .mag-item-1, .mag-item-2, .mag-item-3, .mag-item-4 { grid-column: 1 / 13; }
+            .magazine-grid { display: flex; flex-direction: column; gap: 3rem; }
+            .mag-item-1 img { height: 350px !important; }
+            .mag-item-4 img { height: 300px !important; }
         }
     </style>
 </head>
@@ -133,7 +135,9 @@
                     <a href="catalog.html" class="btn btn-outline-tan rounded-0">Browse Chemicals</a>
                 </div>
                 <div class="mag-item-4 reveal">
-                    <img src="assets/images/about-artisan.png" alt="Chemistry" class="img-fluid w-100" style="height: 500px; object-fit: cover;">
+                    <div class="editorial-img-wrapper">
+                        <img src="assets/images/about-artisan.png" alt="Chemistry" class="img-fluid w-100" style="height: 500px; object-fit: cover;">
+                    </div>
                 </div>
             </div>
         </div>

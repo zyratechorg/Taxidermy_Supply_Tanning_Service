@@ -127,6 +127,7 @@ a {
     margin: 0 1rem;
     position: relative;
     opacity: 1;
+    white-space: nowrap;
 }
 
 .nav-link:hover, .nav-link.active {
