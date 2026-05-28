@@ -898,8 +898,15 @@ footer {
     }
     .editorial-img {
         height: 320px;
-        margin: 0 auto 2rem !important;
+        margin: 0 auto !important;
         display: block;
+    }
+    .editorial-img-overlay {
+        width: 80px;
+        height: 80px;
+        font-size: 1.2rem;
+        bottom: 10px;
+        right: 10px;
     }
     .section-title {
         margin-bottom: 2.5rem;
